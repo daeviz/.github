@@ -18,6 +18,7 @@ Terminal, files, services, Docker, logs, cron, nginx, ports, disk, SSH keys, pac
 <a href="https://github.com/2hjaito/davish"><img src="../assets/products/davish.jpg" alt="Davish screenshot" width="100%" /></a>
 
 <p>
+  <a href="https://github.com/2hjaito/davish/releases"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2F2hjaito%2Fdavish%2Fstats%2Fdownloads.json" alt="Downloads" /></a>
   <a href="https://github.com/2hjaito/davish/releases/latest"><img src="https://img.shields.io/github/v/release/2hjaito/davish?color=0a64d8" alt="Release" /></a>
   <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-6b7180" alt="Platforms" />
 </p>
