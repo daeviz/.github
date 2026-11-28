@@ -16,7 +16,7 @@
 
 ---
 
-## 🧰 Products
+## Products
 
 ### 🖥️ [Davish](https://github.com/2hjaito/davish): a desktop for your Linux servers
 
